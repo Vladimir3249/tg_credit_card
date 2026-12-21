@@ -61,4 +61,4 @@ python3 card_bot.py
 
 ## Автор
 
-Герман Дольников ([@dolnikov](https://t.me/dolnikov))
+Владимир Куринной ([@dolnikov](https://t.me/i50_k_v_symke))
