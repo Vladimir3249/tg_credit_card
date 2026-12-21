@@ -61,4 +61,4 @@ python3 card_bot.py
 
 ## Автор
 
-Владимир Куринной ([@dolnikov](https://t.me/i50_k_v_symke))
+Владимир Куринной ([@i50_k_v_symke](https://t.me/i50_k_v_symke))
